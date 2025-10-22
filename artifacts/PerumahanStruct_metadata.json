@@ -1,0 +1,174 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_nopr",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_namepr",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_alamantpr",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_price",
+						"type": "uint256"
+					}
+				],
+				"name": "addRumah",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "listnopr",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "rumahByNopr",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nopr",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "namepr",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "alamatpr",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "pricepr",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "rumahs",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nopr",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "namepr",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "alamatpr",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "pricepr",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/PerumahanStruct.sol": "PerumahanStruct"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/PerumahanStruct.sol": {
+			"keccak256": "0xc894cf79442385326892d498d91de61297f7b9b5efa94de96b66b73e0bfe3d8d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://aadc0ec581b86c153e14dd88d1cffedea532c097323df6dc95fcda5ef6d75a28",
+				"dweb:/ipfs/QmQkVHTnSkxUtwzQ49Mve9xSwQypihHvvKtP3uLraVDrRY"
+			]
+		}
+	},
+	"version": 1
+}

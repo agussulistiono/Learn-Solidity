@@ -1,0 +1,253 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "daftarMahasiswa",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "umur",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "nim",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "jurusan",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "dataByNIM",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "umur",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "nim",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "jurusan",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getAllMahasiswa",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "string",
+								"name": "nama",
+								"type": "string"
+							},
+							{
+								"internalType": "uint256",
+								"name": "umur",
+								"type": "uint256"
+							},
+							{
+								"internalType": "string",
+								"name": "nim",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "jurusan",
+								"type": "string"
+							}
+						],
+						"internalType": "struct DataMahasiswa.Mahasiswa[]",
+						"name": "",
+						"type": "tuple[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "index",
+						"type": "uint256"
+					}
+				],
+				"name": "getMahasiswa",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "umur",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "nim",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "jurusan",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_nim",
+						"type": "string"
+					}
+				],
+				"name": "getMahasiswaByNIM",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "umur",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "jurusan",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "jumlahMahasiswa",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_nama",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_umur",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_nim",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_jurusan",
+						"type": "string"
+					}
+				],
+				"name": "tambahMahasiswa",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/KampusStruct.sol": "DataMahasiswa"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/KampusStruct.sol": {
+			"keccak256": "0xe8ea44a45d16b7dd93bad6fe7eac2575d69ff2844aa5291f13cf31e3d8895764",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://e6a23594a8bfcd9c59489982edbc4d3f0e9d8918b83e8f60af2c25a7cbdff2dc",
+				"dweb:/ipfs/QmNVPwEBwCmeG9BosdZzEE8in22XaAeHyz7zvCYUyPjqL5"
+			]
+		}
+	},
+	"version": 1
+}
